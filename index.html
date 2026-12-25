@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>248 Secure Coding Checklist - Cybersecurity</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 64 64" width="54" height="54"><rect x="2" y="2" width="60" height="60" rx="8" fill="#0a1f14"/><path d="M22 20 L12 32 L22 44" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 20 L52 32 L42 44" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 16 L28 48" stroke="#facc15" stroke-width="5" stroke-linecap="round"/></svg>
+  </div>
+  <div>
+    <p class="kicker">Project 248 - Cybersecurity</p>
+    <h1>Secure Coding Checklist</h1>
+    <p class="sub">An OWASP-style checklist for your own projects: input validation, authentication, sessions, cryptography, error handling and logging. Open any item to see a do and do-not code example, and track completion per category.</p>
+  </div>
+</header>
+<main>
+  <section class="card scoreCard">
+    <div class="scoreBox">
+      <span id="overallPct">0%</span>
+      <span id="overallCount">0 of 32 done</span>
+    </div>
+    <div class="barsWrap">
+      <h2>Completion by category</h2>
+      <div id="catBars"></div>
+    </div>
+  </section>
+  <section class="card">
+    <div class="controls">
+      <label>Search <input id="search" type="search" placeholder="password, SQL, session..."></label>
+      <label>Category
+        <select id="catFilter">
+          <option value="all">All categories</option>
+        </select>
+      </label>
+      <label>Status
+        <select id="statusFilter">
+          <option value="all">All</option>
+          <option value="done">Done</option>
+          <option value="pending">Pending</option>
+        </select>
+      </label>
+      <button type="button" id="btnReset">Reset progress</button>
+    </div>
+    <p id="emptyMsg" class="empty" hidden>No checklist items match. Try a different search or filter.</p>
+    <div id="list"></div>
+  </section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body>
+</html>
